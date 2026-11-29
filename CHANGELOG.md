@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.2
+
+- Free and web plugin users can call any valid number. A listed business or toll-free number uses 3 credits when it connects; any other number uses 6. A call that does not connect is free. Up to 5 different non-business numbers in 24 hours.
+- New clients dial as soon as the user asks, and Keep going is on unless `keepGoing` is false. ChatGPT's approved listing still asks for a confirmation until that store listing is resubmitted.
+- Cursor, Claude, Codex and Antigravity plugin manifests now read 1.7.2, with the same any-number, immediate-dial and Keep going wording as the Gemini extension. The Claude marketplace card uses that wording too.
+
 ## 1.7.1
 
 - The repo now lives in the official **getosmo** GitHub organization (`github.com/getosmo/osmo-ai-plugins`); the old `Mountainheads-Private-limited/osmo-ai-plugins` address redirects. Every manifest's `repository` points at the new address.

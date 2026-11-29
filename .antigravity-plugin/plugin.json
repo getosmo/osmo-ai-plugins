@@ -1,9 +1,9 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "osmo",
-  "displayName": "OsmO Phone Calls & AI Receptionist",
-  "version": "1.7.1",
-  "description": "OsmO Phone Calls: AI makes real phone calls for you and answers your calls as your AI phone receptionist. Call businesses, helplines or up to 5 numbers at once; book, reschedule, ask, get through phone menus and wait on hold; get the summary, transcript and recording link. A live call card (in apps that show cards) follows up to 5 calls at once, with Call again and Schedule; times are in your own time zone. Every call is confirmed by you first. Receptionist: see who called, pause the AI, choose who is put through, VIP and block lists, caller rules, assistant language, bookings. 50 free credits in the US, Canada, UK and Australia call businesses and toll-free numbers; calling contacts, call-backs, scheduling and the receptionist need an OsmO app plan.",
+  "displayName": "OsmO Phone Calls",
+  "version": "1.7.2",
+  "description": "OsmO Phone Calls: AI makes real phone calls for you and answers your calls as your AI phone receptionist. Call any valid number, including businesses, people and helplines, up to 5 at once; book, reschedule, ask, get through phone menus and wait on hold; get the summary, transcript and recording link. A live call card follows the call. OsmO dials as soon as you ask, and Keep going is on unless you turn it off (ChatGPT's current listing still asks you to confirm). Receptionist: see who called, pause the AI, choose who is put through, VIP and block lists, caller rules, assistant language, bookings. Free web credits: a business or toll-free number uses 3 credits when it connects, any other number uses 6, and calls that do not connect are free. Up to 5 different non-business numbers a day.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Call the pharmacy on Main Street and ask if they're open until 9",
@@ -28,13 +28,6 @@
     "call-screening",
     "spam-calls",
     "customer-service",
-    "reservations",
-    "phone",
-    "call",
-    "phone-call",
-    "make-phone-calls",
-    "receptionist",
-    "AI receptionist",
-    "phone call"
+    "reservations"
   ]
 }
