@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.getosmo/phone-calls",
   "title": "OsmO Phone Calls",
-  "description": "AI calls any number for you, dials immediately, and keeps trying. US/CA/UK/AU.",
-  "version": "1.5.1",
+  "description": "Call a listed business without an account, or sign in to call any number. US/CA/UK/AU/IN.",
+  "version": "1.6.0",
   "websiteUrl": "https://getosmo.app/for-my-ai",
   "repository": {
     "url": "https://github.com/getosmo/osmo-ai-plugins",

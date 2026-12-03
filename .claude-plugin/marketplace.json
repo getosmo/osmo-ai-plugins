@@ -11,7 +11,7 @@
       "name": "osmo",
       "displayName": "OsmO Phone Calls",
       "source": "./",
-      "description": "OsmO's AI makes real phone calls for you and answers your calls as your AI phone receptionist. Call any valid number, including businesses, people and helplines, follow each call on a live call card (in apps that show cards) and get the summary, transcript and recording, with Call again or Schedule; see who called, manage caller rules, VIP and block lists and bookings. OsmO dials as soon as you ask, and Keep going is on unless you turn it off (ChatGPT's current listing still asks you to confirm). Sign in with your phone number; no API key. Free web credits: a business or toll-free number uses 3 credits when it connects, any other number uses 6, and calls that do not connect are free. Up to 5 different non-business numbers a day.",
+      "description": "OsmO's AI makes real phone calls for you and answers your calls as your AI phone receptionist. Call any valid number, including businesses, people and helplines, follow each call on a live call card (in apps that show cards) and get the summary, transcript and recording, with Call again or Schedule; see who called, manage caller rules, VIP and block lists and bookings. OsmO dials as soon as you ask, and Keep going is on unless you turn it off (ChatGPT's current listing still asks you to confirm). Continue without an account to call a listed business, or sign in with your phone number; no API key. Free web credits: a business or toll-free number uses 3 credits when it connects, any other number uses 6, and calls that do not connect are free. Up to 5 different non-business numbers a day.",
       "author": {
         "name": "OsmO AI",
         "url": "https://getosmo.app"

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0
+
+- Continue without an account: on the OsmO connect page a new user can pick "Continue without an account" and place a call to a listed business or customer-care number that OsmO just found for them, in the US, UK, Canada, Australia or India. They give a name, confirm the preview, and can place at most two calls a day. Signing in with a phone number is still needed for a personal number, more calls, several numbers at once, scheduled calls, Keep going, the receptionist and call history.
+- Cursor, Claude, Codex, Antigravity and Gemini manifests now read 1.8.0 with that guest-versus-signed-in wording. `grok/osmo/` is 1.4.0 and `server.json` (Official MCP Registry entry `app.getosmo/phone-calls`) is 1.6.0.
+- Matches ChatGPT listing 1.9.0 (OsmO Phone Calls), which OpenAI approved on 3 Dec 2026.
+
 ## 1.7.2
 
 - Free and web plugin users can call any valid number. A listed business or toll-free number uses 3 credits when it connects; any other number uses 6. A call that does not connect is free. Up to 5 different non-business numbers in 24 hours.
