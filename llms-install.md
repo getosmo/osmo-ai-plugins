@@ -34,11 +34,13 @@ For the Cline extension, add this to `cline_mcp_settings.json`:
 
 Other clients: add a remote/HTTP server named `osmo` with the same URL.
 
-## 2. Sign in
+## 2. Choose how to connect
 
-On first use the client opens `https://api.getosmo.app/mcp/oauth/connect` in the browser. **The user**
-enters their phone number and the one-time code there. Never ask for the code in chat, never type it
-for the user, and never store it. New users in the US, Canada, the UK and Australia get 50 free credits. With signed-in web credits, a connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal number costs 6 credits when connected. Unanswered calls are free.
+Open the authorization page in your MCP client. For a first test, select **Continue without an account**, choose your country, and run `osmo_help`. It shows what the guest connection can do without dialing a phone.
+
+To see calls from your own OsmO account, choose phone sign-in and enter your number and verification code on OsmO’s page. Keep the code out of the chat. For incoming calls, your mobile line must already forward calls to the OsmO receptionist on that account. Then ask, “Who called me today, and what did they want?” [Set up incoming calls on your existing number](https://getosmo.app/ai-calls/ai-receptionist-keep-your-number)
+
+For outbound calls, new eligible accounts in the US, Canada, the UK and Australia receive 50 web credits. A connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal call costs 6. Unanswered calls use zero credits.
 
 ## 3. Check it
 
