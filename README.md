@@ -171,9 +171,10 @@ The "Guide" column links to OsmO's own step-by-step page for that app.
 | **Perplexity** (Pro, Max, Enterprise) | Plugins → Add custom → Add MCP connector → Remote → URL `https://api.getosmo.app/mcp` | [guide](https://getosmo.app/ai-calls/perplexity-phone-calls-setup) |
 | **OpenClaw** | `openclaw skills install @getosmo/osmo-phone-calls`, then the two commands [below](#openclaw) | [ClawHub](https://clawhub.ai/getosmo/osmo-phone-calls) |
 | **Hermes** | add the YAML [below](#hermes), then `hermes mcp login osmo` | — |
-| **Cline, Windsurf, OpenCode, any MCP client** | add a remote (Streamable HTTP) server with the URL above and OAuth sign-in. Cline: see [`llms-install.md`](llms-install.md) | — |
+| **Cline CLI** | Add OsmO, authorize a guest or sign in, then run `osmo_help`. | [Cline setup](llms-install.md) |
+| **Windsurf, OpenCode, any MCP client** | Add a remote (Streamable HTTP) server with the URL above and sign in with OAuth. | — |
 
-We have not tested the rows with no guide (OpenClaw, Hermes, Cline, Windsurf, OpenCode) end to end
+We have not tested the rows with no guide (OpenClaw, Hermes, Windsurf, OpenCode) end to end
 ourselves. Those rows follow each client's own documented syntax. If a command is out of date for
 your version, please [open an issue](https://github.com/getosmo/osmo-ai-plugins/issues).
 

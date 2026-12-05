@@ -9,7 +9,15 @@ lists, caller rules, bookings).
 ## 1. Add the server
 
 There is **no API key**. The server uses OAuth 2.1 (PKCE, dynamic client registration), so your
-client must support MCP OAuth sign-in. In Cline, add this to `cline_mcp_settings.json`:
+client must support MCP OAuth sign-in. In the Cline CLI, run:
+
+```sh
+cline mcp add osmo https://api.getosmo.app/mcp --transport streamableHttp --yes
+```
+
+On December 5, 2026, the Cline client completed guest authorization, discovered six guest tools and returned a successful `osmo_help` response.
+
+For the Cline extension, add this to `cline_mcp_settings.json`:
 
 ```json
 {
