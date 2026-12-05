@@ -63,8 +63,7 @@ the same answers as text. *Screenshots use sample data.*
 </table>
 
 **New users get 50 free credits** at [getosmo.app/login](https://getosmo.app/login), in the US, Canada,
-the UK and Australia. An answered call uses 3 credits, however long it is. A call nobody answers is
-free. With free credits, OsmO calls businesses and toll-free numbers; calling your contacts and scheduling calls need an OsmO app plan.
+the UK and Australia. With signed-in web credits, a connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal number costs 6 credits when connected. Unanswered calls are free.
 
 ## Contents
 
@@ -81,6 +80,8 @@ free. With free credits, OsmO calls businesses and toll-free numbers; calling yo
 - [Support, security and license](#support-security-and-license)
 
 ## How it works
+
+This diagram shows the guest confirmation flow. Signed-in clients can dial immediately.
 
 ```mermaid
 sequenceDiagram
@@ -233,9 +234,11 @@ mcp_servers:
 
 ## What it can and can't do
 
-> With free credits, OsmO calls businesses and toll-free numbers; calling your contacts and scheduling calls need an OsmO app plan.
+> With signed-in web credits, a connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal number costs 6 credits when connected. Unanswered calls are free.
 
-**With any account, including free credits:**
+Guests can call a listed business or customer-care number found by OsmO, up to twice a day. A personal number requires phone sign-in.
+
+**With a signed-in account:**
 
 - Book, reschedule or cancel an appointment or a table.
 - Ask a shop, clinic or restaurant about opening hours, prices, stock or an order.
@@ -272,7 +275,6 @@ mcp_servers:
 - Call personal numbers found on the web.
 - Need card numbers, bank PINs, passwords or sign-in codes typed into the chat. None of its tools
   take them, the skill tells your AI never to ask for them, and the sign-in code goes on OsmO's own page.
-- Dial anything before you say yes.
 
 Calls come from the OsmO number for your country. The voice AI speaks English, Spanish and Hindi.
 
@@ -280,10 +282,11 @@ Calls come from the OsmO number for your country. The voice AI speaks English, S
 
 | | |
 |---|---|
-| New users (US, Canada, UK, Australia) | 50 free credits when you sign in at [getosmo.app/login](https://getosmo.app/login). No card. Calls businesses and toll-free numbers. |
-| An answered call | 3 credits, however long it is |
+| New users (US, Canada, UK, Australia) | 50 free credits when you sign in at [getosmo.app/login](https://getosmo.app/login). No card. |
+| Listed business or toll-free call | 3 web credits when connected |
+| Eligible domestic personal call | 6 web credits when connected. Up to 5 distinct non-business numbers in 24 hours. |
 | A call nobody answers | free |
-| Contacts, scheduled calls, screening | need an OsmO app plan. Signing in to the app ends any free credits you have left. |
+| App contact sync and inbound screening | need an OsmO app plan. Signing in to the app ends any free credits you have left. |
 | After the free credits | keep calling with a plan in the OsmO app ([iOS](https://apps.apple.com/us/app/osmo-ai-phone-assistant/id6761623744), [Android](https://play.google.com/store/apps/details?id=com.osmo.aicallassistant)) |
 
 If your free credits run out, the tools say so and point you to the OsmO app
@@ -291,8 +294,7 @@ If your free credits run out, the tools say so and point you to the OsmO app
 
 ## Safety and privacy
 
-- **You confirm every call.** `place_call` first returns a preview: who will be called, the number,
-  what will be said and when. Nothing is dialled until your AI sends it back with your approval.
+- **Calling can dial immediately.** A signed-in request in clients such as Claude can place a real call immediately. Guests confirm the preview. Follow the active tool’s instructions when it asks for confirmation.
   Changing or deleting a setting or rule works the same way.
 - **Sign-in happens on OsmO's page,** not in the chat. Never paste the one-time code into a chat. No
   API key or password is stored in this repo or in your AI app's config.
@@ -315,7 +317,7 @@ directory review approved, so its tool text can differ slightly.
 
 | Tool | What it does | Changes something? |
 |---|---|---|
-| `place_call` | Call one number, or up to 5. Returns a preview first. Calling contacts and booking for later need an OsmO app plan. | yes, after you confirm |
+| `place_call` | Call one number, or up to 5. A signed-in user can supply an eligible domestic personal number. Guests confirm a listed business call. Follow the tool instructions for the connected client. | yes, places a real call |
 | `get_call_status` | Progress and result of a call OsmO placed | no |
 | `cancel_scheduled_call` | Cancel a call booked for later (OsmO app plan) | yes, after you confirm |
 | `list_scheduled_calls` | Calls booked for later (OsmO app plan) | no |

@@ -7,13 +7,11 @@ also your AI phone receptionist: it answers and screens calls to your own number
 you who called and what they wanted, and change how the receptionist handles your calls.
 
 New users in the US, Canada, UK and Australia get 50 free credits at
-[getosmo.app/login](https://getosmo.app/login). An answered call uses 3 credits; a call nobody answers
-is free. Free credits call businesses and toll-free numbers; calling your contacts, calling back
-people who called you, scheduling calls and the AI receptionist need an OsmO app plan.
+[getosmo.app/login](https://getosmo.app/login). With signed-in web credits, a connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal number costs 6 credits when connected. Unanswered calls are free. Guests can call a listed business or customer-care number found by OsmO, up to twice a day. A personal number requires phone sign-in.
 
 ## Installation
 
-In Grok Build, open `/plugin`, search for **OsmO**, and install. On first connection Grok opens the
+While the [marketplace submission](https://github.com/xai-org/plugin-marketplace/pull/2044) is in review, add the remote server manually with `grok mcp add --transport http osmo https://api.getosmo.app/mcp`. On first connection Grok opens the
 OsmO sign-in page; enter your phone number and the one-time code there. No API key is needed and
 nothing should be pasted into chat.
 
@@ -26,7 +24,7 @@ nothing should be pasted into chat.
 
 Tools (the server's `tools/list` is the source of truth; 27 today):
 
-- **Calls:** place a call to 1–5 numbers (preview first, dialled only on your yes) and follow its
+- **Calls:** place a call to 1–5 numbers after the user requests the call and follow its
   status; find a business (Google Maps listings) or a company's customer-care number; find a contact
   in your call history or phone contacts; schedule calls for later, list and cancel them; list past
   calls and open one for its summary, transcript and ▶ Play recording link.

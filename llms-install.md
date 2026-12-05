@@ -30,20 +30,18 @@ Other clients: add a remote/HTTP server named `osmo` with the same URL.
 
 On first use the client opens `https://api.getosmo.app/mcp/oauth/connect` in the browser. **The user**
 enters their phone number and the one-time code there. Never ask for the code in chat, never type it
-for the user, and never store it. New users in the US, Canada, the UK and Australia get 50 free credits. With free credits, OsmO calls businesses and toll-free numbers; calling your contacts and scheduling calls need an OsmO app plan.
+for the user, and never store it. New users in the US, Canada, the UK and Australia get 50 free credits. With signed-in web credits, a connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal number costs 6 credits when connected. Unanswered calls are free.
 
 ## 3. Check it
 
 Call `osmo_help`. It is read-only and places no call. It lists what this account can do.
 
 **Do not call `place_call` as a test.** A confirmed call rings a real phone and uses credits.
-`place_call` without `confirmed: true` only returns a preview. Show that preview to the user and send
-`confirmed: true` only after they say yes. Keep `autoApprove` empty so the user approves each call.
+Signed-in clients can dial immediately. Guests confirm a preview. Keep `autoApprove` empty so the user approves each call.
 
 ## Notes
 
-- With free credits, OsmO calls businesses and toll-free numbers; calling your contacts, calling back callers, scheduling calls and the AI receptionist need an OsmO app plan. It does not call emergency services, send text messages or send email.
-- An answered call uses 3 credits; an unanswered call is free.
+- Guests can call a listed business or customer-care number found by OsmO, up to twice a day. A personal number requires phone sign-in. It does not call emergency services, send text messages or send email.
 - Follow [`skills/osmo-phone-calls/SKILL.md`](skills/osmo-phone-calls/SKILL.md) and
   [`skills/osmo-ai-receptionist/SKILL.md`](skills/osmo-ai-receptionist/SKILL.md) for how to use the
   tools. Network details: [README, Authentication and network](README.md#authentication-and-network).
