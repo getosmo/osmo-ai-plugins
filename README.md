@@ -31,7 +31,7 @@
   <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad0ed3277688191b90bd9dafe5d6cd9"><img alt="Add to ChatGPT" src="https://img.shields.io/badge/Add_to-ChatGPT-10a37f?style=for-the-badge"></a>
 </p>
 
-**Tested by BBC News (Dec 2026).** BBC News cyber correspondent Joe Tidy wrote: "I tested one called OsmO which works as a plugin through ChatGPT."
+**Tested by BBC News (Dec 2026).** In ["I asked an AI bot to make my phone calls. Here's what happened"](https://www.bbc.com/news/articles/cm0eve81dlxro), BBC News cyber correspondent Joe Tidy wrote: "I tested one called OsmO which works as a plugin through ChatGPT."
 
 ```
 You:   Call the pharmacy on Main Street and ask if they're open until 9 tonight.
