@@ -40,7 +40,7 @@ Open the authorization page in your MCP client. For a first test, select **Conti
 
 To see calls from your own OsmO account, choose phone sign-in and enter your number and verification code on OsmO’s page. Keep the code out of the chat. For incoming calls, your mobile line must already forward calls to the OsmO receptionist on that account. Then ask, “Who called me today, and what did they want?” [Set up incoming calls on your existing number](https://getosmo.app/ai-calls/ai-receptionist-keep-your-number)
 
-For outbound calls, new eligible accounts in the US, Canada, the UK and Australia receive 50 web credits. A connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal call costs 6. Unanswered calls use zero credits.
+For outbound calls, new eligible accounts in the US, Canada, the UK and Australia receive 50 web credits. Every connected call costs 3 credits, to a business or a personal number. Unanswered calls use zero credits.
 
 ## 3. Check it
 

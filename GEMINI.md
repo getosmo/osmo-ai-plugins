@@ -7,7 +7,7 @@ the hosted OsmO MCP server. There is no API key: the user signs in once with the
 - MCP server: `https://api.getosmo.app/mcp` (Streamable HTTP, OAuth 2.1 with PKCE and dynamic
   client registration)
 - New users get 50 free credits at https://getosmo.app/login (US, Canada, UK, Australia).
-  With signed-in web credits, a connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal number costs 6 credits when connected. Unanswered calls are free.
+  With signed-in web credits, every connected call costs 3 credits, to a business or a personal number. Unanswered calls are free.
 - Terms: https://getosmo.app/terms · Privacy: https://getosmo.app/privacy
 
 ## Connect

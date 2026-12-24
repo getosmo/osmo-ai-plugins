@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.1
+
+- One price: every connected call uses 3 credits, to a business or a personal number. Before, a personal number used 6 on signed-in web credits. A call that does not connect is still free, and the limit of 5 different non-business numbers in 24 hours is unchanged.
+
 ## 1.8.0
 
 - Continue without an account: on the OsmO connect page a new user can pick "Continue without an account" and place a call to a listed business or customer-care number that OsmO just found for them, in the US, UK, Canada, Australia or India. They give a name, confirm the preview, and can place at most two calls a day. Signing in with a phone number is still needed for a personal number, more calls, several numbers at once, scheduled calls, Keep going, the receptionist and call history.

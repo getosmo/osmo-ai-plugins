@@ -1,6 +1,6 @@
 ---
 name: osmo
-description: Use when the user wants an AI to place a real phone call for them — call a shop, clinic, restaurant, helpline or one of their contacts, ask a question, book or reschedule something, get through a phone menu, call up to 5 numbers at once or schedule a call in the user's own time zone, follow each call live (a call card in apps that show cards), and bring back the answer with a summary, transcript and recording link, plus an offer to call again or schedule it. Also use to see who called the user's OsmO number and run their AI receptionist: pause the AI, who is put through, VIP and block lists, caller rules, assistant language, bookings. Free web credits call any valid number: a business or toll-free number uses 3 credits when it connects, any other number uses 6, and a call that does not connect is free. Up to 5 different non-business numbers a day. OsmO dials as soon as you ask and Keep going is on unless you turn it off. Not for SMS or email.
+description: Use when the user wants an AI to place a real phone call for them — call a shop, clinic, restaurant, helpline or one of their contacts, ask a question, book or reschedule something, get through a phone menu, call up to 5 numbers at once or schedule a call in the user's own time zone, follow each call live (a call card in apps that show cards), and bring back the answer with a summary, transcript and recording link, plus an offer to call again or schedule it. Also use to see who called the user's OsmO number and run their AI receptionist: pause the AI, who is put through, VIP and block lists, caller rules, assistant language, bookings. Free web credits call any valid number: every call that connects uses 3 credits, to a business or a personal number, and a call that does not connect is free. Up to 5 different non-business numbers a day. OsmO dials as soon as you ask and Keep going is on unless you turn it off. Not for SMS or email.
 ---
 
 # OsmO Phone Calls
@@ -11,7 +11,7 @@ the hosted OsmO MCP server. There is no API key: the user signs in once with the
 - MCP server: `https://api.getosmo.app/mcp` (Streamable HTTP, OAuth 2.1 with PKCE and dynamic
   client registration)
 - New users get 50 free credits at https://getosmo.app/login (US, Canada, UK, Australia).
-  With signed-in web credits, a connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal number costs 6 credits when connected. Unanswered calls are free.
+  With signed-in web credits, every connected call costs 3 credits, to a business or a personal number. Unanswered calls are free.
 - Terms: https://getosmo.app/terms · Privacy: https://getosmo.app/privacy
 
 ## Connect

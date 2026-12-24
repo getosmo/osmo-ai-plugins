@@ -7,7 +7,7 @@ also your AI phone receptionist: it answers and screens calls to your own number
 you who called and what they wanted, and change how the receptionist handles your calls.
 
 New users in the US, Canada, UK and Australia get 50 free credits at
-[getosmo.app/login](https://getosmo.app/login). With signed-in web credits, a connected call to a listed business or toll-free number costs 3 credits. An eligible domestic personal number costs 6 credits when connected. Unanswered calls are free. Guests can call a listed business or customer-care number found by OsmO, up to twice a day. A personal number requires phone sign-in.
+[getosmo.app/login](https://getosmo.app/login). With signed-in web credits, every connected call costs 3 credits, to a business or a personal number. Unanswered calls are free. Guests can call a listed business or customer-care number found by OsmO, up to twice a day. A personal number requires phone sign-in.
 
 ## Installation
 
