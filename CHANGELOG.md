@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.2
+
+- New OsmO logo. The sample card pictures are new screenshots that show it. No tool, price or behaviour changed.
+- Cursor, Claude, Codex, Antigravity and Gemini manifests read 1.8.2; `grok/osmo/` is 1.4.2.
+
 ## 1.8.1
 
 - One price: every connected call uses 3 credits, to a business or a personal number. Before, a personal number used 6 on signed-in web credits. A call that does not connect is still free, and the limit of 5 different non-business numbers in 24 hours is unchanged.
